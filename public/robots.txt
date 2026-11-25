@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.devantaglobal.com/sitemap.xml
+# AI discovery summary: https://www.devantaglobal.com/llms.txt

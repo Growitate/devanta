@@ -1,0 +1,22 @@
+{
+  "name": "devanta-global",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 411 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 411",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.0"
+  }
+}

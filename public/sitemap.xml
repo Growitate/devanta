@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.devantaglobal.com/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.devantaglobal.com/images/freight-truck-hero.webp</image:loc>
+      <image:title>Devanta Global India Sourcing and International Freight</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.devantaglobal.com/about/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.devantaglobal.com/images/file_0000000023d0821083006189c5d20287.webp</image:loc>
+      <image:title>Devanta Global Quality Inspection and Warehouse Verification in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.devantaglobal.com/categories/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.devantaglobal.com/images/file_00000000b4fc821098d0a1790060cc26.webp</image:loc>
+      <image:title>Curated Export Product Categories from India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.devantaglobal.com/contact/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.devantaglobal.com/images/devanta-logo.jpg</image:loc>
+      <image:title>Devanta Global Contact and Sourcing Enquiry</image:title>
+    </image:image>
+  </url>
+</urlset>
