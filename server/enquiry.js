@@ -172,7 +172,7 @@ function buildEnquiryEmails({ fields, files, referenceId, officialEmail, fromHea
 }
 
 export function getMailSettings(env = process.env) {
-  const siteEmail = sanitizeHeaderValue(env.SITE_EMAIL || env.ENQUIRY_TO_EMAIL || 'founder.devantaglobal@gmail.com');
+  const siteEmail = sanitizeHeaderValue(env.SITE_EMAIL || env.ENQUIRY_TO_EMAIL || 'exports@devantaglobal.com');
   const toEmail = sanitizeHeaderValue(env.ENQUIRY_TO_EMAIL || env.SITE_EMAIL || env.SMTP_USER || siteEmail);
   const smtpHost = sanitizeHeaderValue(env.SMTP_HOST || '');
   const smtpPort = Number(env.SMTP_PORT || 465);

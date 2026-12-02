@@ -204,7 +204,7 @@ if (form) {
       const result = await response.json().catch(() => ({}));
 
       if (!response.ok || !result.ok) {
-        const fallbackEmail = form.dataset.fallbackEmail || 'founder.devantaglobal@gmail.com';
+        const fallbackEmail = form.dataset.fallbackEmail || 'exports@devantaglobal.com';
         const errorMsg = result.error || `Could not submit the enquiry automatically. Please email ${fallbackEmail}.`;
         setStatus(errorMsg, true);
         return;
@@ -255,7 +255,7 @@ if (form) {
       }
       form.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } catch {
-      const fallbackEmail = form.dataset.fallbackEmail || 'founder.devantaglobal@gmail.com';
+      const fallbackEmail = form.dataset.fallbackEmail || 'exports@devantaglobal.com';
       setStatus(`Network error while sending your enquiry. Please try again or email ${fallbackEmail} directly.`, true);
     } finally {
       if (submitBtn) {

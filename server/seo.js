@@ -1,6 +1,6 @@
 import { getMailSettings } from './enquiry.js';
 
-export const DEFAULT_EMAIL = 'founder.devantaglobal@gmail.com';
+export const DEFAULT_EMAIL = 'exports@devantaglobal.com';
 const GA_RE = /^(G|AW|GT)-[A-Z0-9]+$/i;
 const GSC_RE = /^[A-Za-z0-9_-]{8,128}$/;
 const GSC_FILE_RE = /^google[a-f0-9]{16}\.html$/;
